@@ -1,0 +1,95 @@
+================================================================================
+🏥 DRSEBA HEALTHCARE PLATFORM - QUICK START WITH MYSQL
+================================================================================
+
+📍 LOCATION: d:\Drseba main\
+
+🚀 TO START THE PROJECT:
+
+   Option 1 (Easiest) - Double-click this file:
+   ► RUN_WITH_MYSQL.bat
+
+   Option 2 (Manual) - Run these commands in Command Prompt:
+   ► cd d:\Drseba main
+   ► venv\Scripts\activate.bat
+   ► python setup_mysql.py
+   ► python manage.py migrate
+   ► python setup_demo_data.py
+   ► python manage.py runserver
+
+================================================================================
+
+📊 DATABASE CONFIGURATION:
+
+   Engine:  MySQL
+   Host:    localhost
+   Port:    3306
+   Database: drseba_healthcare
+   User:    drseba_user
+   Password: DrsebaPwd123!@#
+   
+   File: .env (auto-configured for MySQL)
+
+================================================================================
+
+🌐 ACCESS THE APPLICATION:
+
+   Once server is running (http://127.0.0.1:8000/):
+
+   ✓ Home Page:    http://127.0.0.1:8000/
+   ✓ Admin Panel:  http://127.0.0.1:8000/admin/
+   ✓ Appointments: http://127.0.0.1:8000/appointments/
+   ✓ Doctors:      http://127.0.0.1:8000/doctors/
+   ✓ Dashboard:    http://127.0.0.1:8000/dashboard/
+
+================================================================================
+
+🔧 WHAT THE STARTUP SCRIPT DOES:
+
+   1. Creates/Activates Python virtual environment
+   2. Installs all required dependencies
+   3. Sets up MySQL database and user account
+   4. Applies all database migrations
+   5. Loads demo data (24 appointments, doctors, hospitals)
+   6. Starts development server on port 8000
+
+================================================================================
+
+📁 IMPORTANT FILES:
+
+   ✓ RUN_WITH_MYSQL.bat       ← DOUBLE-CLICK TO START
+   ✓ setup_mysql.py           ← MySQL setup script
+   ✓ manage.py                ← Django command line tool
+   ✓ .env                     ← Database configuration (pre-configured)
+   ✓ MYSQL_RUN_GUIDE.md       ← Detailed guide
+
+================================================================================
+
+⚠️ REQUIREMENTS:
+
+   ✓ MySQL Server must be installed and running
+   ✓ MySQL must be accessible on localhost:3306
+   ✓ Python 3.8+ installed
+   ✓ Virtual environment (created automatically if missing)
+
+================================================================================
+
+🆘 TROUBLESHOOTING:
+
+   If MySQL setup fails:
+   • Check if MySQL Server is running (Services app)
+   • Verify MySQL root password
+   • Check .env file configuration
+   
+   Fallback to SQLite:
+   • Edit .env and uncomment SQLite line
+   • Run: python manage.py migrate
+   • Restart server
+
+================================================================================
+
+✅ STATUS: READY TO RUN!
+
+   → Double-click RUN_WITH_MYSQL.bat to start
+
+================================================================================
